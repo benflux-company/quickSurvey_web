@@ -87,7 +87,7 @@ export default function ConnexionPage() {
           <Button 
             type="submit" 
             disabled={form.formState.isSubmitting} 
-            className="w-full h-12 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-semibold shadow-xl shadow-slate-200 transition-all hover:-translate-y-0.5 active:translate-y-0"
+            className="w-full h-12 bg-indigo-700 hover:bg-indigo-800 text-white rounded-xl font-semibold shadow-xl shadow-slate-200 transition-all hover:-translate-y-0.5 active:translate-y-0"
           >
             {form.formState.isSubmitting ? (
               <Loader2 className="animate-spin mr-2" size={20} />
@@ -100,7 +100,7 @@ export default function ConnexionPage() {
         </form>
       </Form>
 
-      {/* --- Footer de la carte : Séparateur & Inscription --- */}
+
       <div className="mt-8 space-y-6">
         <div className="relative">
           <div className="absolute inset-0 flex items-center"><span className="w-full border-t border-slate-100"></span></div>

@@ -11,7 +11,7 @@ export const authService = {
   async connexion(data: AuthInput): Promise<AuthResponse> {
     await new Promise((resolve) => setTimeout(resolve, 1000));
 
-    if (data.email === "admin@test.com" && data.motDePasse === "password123") {
+    if (data.email === "muhirevictor2020@gmail.com" && data.motDePasse === "@Muhire2020") {
       return {
         id: "usr_789",
         nom: "Développeur Senior",

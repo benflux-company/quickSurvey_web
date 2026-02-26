@@ -7,3 +7,16 @@ export const authSchema = z.object({
 });
 
 export type AuthInput = z.infer<typeof authSchema>;
+
+
+export const registerSchema = z.object({
+  nom: z.string().min(2, "Le nom est requis"),
+  email: z.string().email("Email invalide"),
+  motDePasse: z.string().min(8, "8 caractères minimum"),
+  confirmMdp: z.string()
+}).refine((data) => data.motDePasse === data.confirmMdp, {
+  message: "Les mots de passe ne correspondent pas",
+  path: ["confirmMdp"],
+});
+
+export type RegisterInput = z.infer<typeof registerSchema>;
